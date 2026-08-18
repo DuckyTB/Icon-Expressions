@@ -7,13 +7,13 @@ A Geode mod that swaps the cubes sprite for hand-drawn expression artwork.
 ## How it works
 
 A GD cube icon is drawn as two stacked sprites: the body (`m_iconSprite`, tinted with your
-colour 1) and the eye pupil (`m_iconSpriteSecondary`, tinted with colour 2). For cube 75 the
+colour 1) and the eye pupil (`m_iconSpriteSecondary`, tinted with colour 2). For cube the
 game's own frames are:
 
 | layer | frame | size |
 | --- | --- | --- |
-| body | `player_75_001.png` | 30x30 points |
-| pupil | `player_75_2_001.png` | 14x14, offset `{0,15}` |
+| body | `player_001.png` | 30x30 points |
+| pupil | `player_2_001.png` | 14x14, offset `{0,15}` |
 
 The drawn expressions already contain the eye, so the mod:
 
@@ -28,7 +28,7 @@ colours whenever they change.
 
 ### Art size and scaling
 
-The art is shipped at its native **128x128**, copied from `F:\Icon 75` with no resampling.
+The art is shipped at its native **128x128**, copied from the users folder with no resampling.
 Geode treats a source sprite as the UHD (4x) variant and halves it for the 2x and 1x
 versions, so the frames come out 128/64/32 px — i.e. **32 points** at any texture quality,
 where the game's own cube frame is **30 points**.
